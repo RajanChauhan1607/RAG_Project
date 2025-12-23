@@ -1,0 +1,28 @@
+# Python cache
+__pycache__/
+*.py[oc]
+
+# Build artifacts
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments & env vars
+.venv/
+.env
+.python-version
+
+# Coverage / test files
+.early.coverage
+.coverage
+htmlcov/
+
+# Vector DB / RAG data (IMPORTANT)
+qdrant_storage/
+uploads/
+*.pdf
+
+# OS files
+.DS_Store
+Thumbs.db
